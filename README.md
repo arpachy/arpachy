@@ -20,22 +20,84 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-</p>
+---
 
 ### 🚀 About Me
 I am currently pursuing my studies in Computer Science & Engineering at **East Delta University**, where I am building a strong academic foundation while relentlessly exploring the world of technology. As a dedicated full-stack web developer and an aspiring AI software engineer, I am deeply passionate about turning creative ideas into responsive, user-centric web applications. My journey in tech is driven by continuous learning, a growth mindset, and a clear goal: to master advanced software architecture, integrate intelligent AI solutions, and solve complex problems through clean, efficient code.
 
-```javascript
-const arpa = {
-  university: "East Delta University (CSE)",
-  role: ["Full-Stack Web Developer", "Aspiring AI Software Engineer"],
-  languages: ["Python", "Java", "JavaScript", "C", "C++"],
-  techStack: {
-    frontEnd: ["React", "Next.js", "Tailwind CSS", "DaisyUI"],
-    backEnd: ["Node.js", "MongoDB"],
-    tools: ["Git", "GitHub", "VS Code"]
-  },
-  currentMission: "Building scalable web apps & exploring AI integration 🚀"
-};
+---
+
+### 🧠 My Learning Methods & Expertise
+
+* **💻 Core Programming & Algorithmic Thinking**
+  * **Tech Focus:** C, C++, Java, Python, JavaScript
+  * **Approach:** Strengthening logical reasoning, data structures, and problem-solving skills through consistent hands-on coding and clean code practices.
+
+* **🌐 Full-Stack Web Engineering**
+  * **Tech Focus:** React, Next.js, Tailwind CSS, DaisyUI, Node.js, MongoDB
+  * **Approach:** Project-based active learning—building responsive, component-driven user interfaces paired with scalable backend APIs and database design.
+
+* **🤖 AI & Software Architecture Exploration**
+  * **Tech Focus:** Python, Intelligent Web Integration, System Design
+  * **Approach:** Continuously exploring how AI capabilities can be integrated into modern software applications to create smart, impactful user experiences.
+
+* **🔄 Version Control & Development Workflow**
+  * **Tech Focus:** Git, GitHub, VS Code
+  * **Approach:** Practicing structured repository management, regular meaningful commits, branching strategies, and collaborative open-source workflows.
+
+---
+
+### 🛠️ Languages & Tech Stack
+
+**💻 Programming Languages**
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+</p>
+
+**🌐 Frontend Development**
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" alt="DaisyUI" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+</p>
+
+**🗄️ Backend & Database**
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+
+**⚙️ Tools & Version Control**
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
+</p>
+
+---
+
+### 📊 GitHub Stats & Activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arpachy&theme=radical" alt="Profile Details" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arpachy&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arpachy&theme=radical" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=arpachy&theme=radical&hide_border=false" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/arpachy/arpachy/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
+</p>
